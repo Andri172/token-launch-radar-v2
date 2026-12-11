@@ -1,8 +1,8 @@
-# Token Radar v2
+# token-launch-radar-v2
 
-[![make.fun](https://img.shields.io/badge/make.fun-token--radar--01-f5b544)](https://make.fun/c/token-radar-01)
-[![repo](https://img.shields.io/badge/repo-token--launch--radar--v2-2dd4bf)](https://github.com/Andri172/token-launch-radar-v2)
-[![owner](https://img.shields.io/badge/owner-Andri172-101827)](https://github.com/Andri172)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Andri172/token-launch-radar-v2/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Andri172/token-launch-radar-v2/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 Pre-token protocols ranked by risk-adjusted implied value, with the
 held-out error of every model printed next to the numbers it produces.
@@ -116,3 +116,7 @@ value is scenario arithmetic for ranking, not financial advice.
 
 MIT — see `LICENSE`. `vendor/makefun-board.ts` is the make.fun kit's
 vendored dossier library, copied byte-for-byte as the gate requires.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=tv86zvxh&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
