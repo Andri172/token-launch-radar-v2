@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols, priced with their error bars</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div>
+      <h1>Token Radar</h1>
+      <p class="tag">Pre-token protocols ranked by risk-adjusted implied value, error bars included.</p>
+    </div>
+  </div>
+  <div class="asof" id="asof"></div>
+</header>
+
+<section class="evidence" id="evidence" aria-label="Held-out validation evidence"></section>
+<section class="lanes" id="lanes" aria-label="Snapshot accounting"></section>
+<section class="live" id="live" aria-label="Already live, set aside"></section>
+
+<main id="board-view">
+  <form class="controls" id="controls">
+    <label class="grow">Search
+      <input type="search" id="q" placeholder="name or slug…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="cat"><option value="">All categories</option></select>
+    </label>
+    <label>Chain
+      <select id="chain"><option value="">All chains</option></select>
+    </label>
+    <label>Verdict
+      <select id="verdict">
+        <option value="">Any verdict</option>
+        <option>FARM</option><option>MARGINAL</option><option>WAIT</option>
+      </select>
+    </label>
+    <label>Min TVL
+      <select id="mintvl">
+        <option value="0">Any size</option>
+        <option value="25000000">$25M+</option>
+        <option value="50000000">$50M+ (watchlist floor)</option>
+        <option value="100000000">$100M+</option>
+        <option value="500000000">$500M+</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="watch"> Watchlist only</label>
+    <div class="exports">
+      <button type="button" id="csv">CSV</button>
+      <button type="button" id="json">JSON</button>
+    </div>
+  </form>
+
+  <p class="count" id="count"></p>
+  <div class="tablewrap">
+    <table id="board">
+      <thead><tr>
+        <th class="num">Rank</th>
+        <th>Protocol</th>
+        <th>Category</th>
+        <th class="num sortable" data-sort="tvl_usd">TVL</th>
+        <th class="num sortable" data-sort="change_7d">7d</th>
+        <th class="num sortable" data-sort="value_if_launched_usd">Value if launched</th>
+        <th class="num sortable" data-sort="odds">Peer odds</th>
+        <th class="num sortable sorted" data-sort="implied_value_usd">Implied</th>
+        <th class="num">80% band</th>
+        <th>Verdict</th>
+        <th class="num" title="Select up to 3 to compare">Cmp</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <section id="compare" class="compare" hidden></section>
+</main>
+
+<main id="detail-view" hidden></main>
+
+<section class="method" id="method"></section>
+
+<footer>
+  <p>Snapshot data: DefiLlama protocol record as frozen in the competition input. “Records no token” describes that record, not a guarantee about the protocol. Implied value is this entry’s scenario arithmetic, not a prediction and not financial advice.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
